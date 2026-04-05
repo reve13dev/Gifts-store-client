@@ -1,6 +1,6 @@
 # Gifts Store — client
 
-React (Vite) SPA for the grocery store app: auth, shop, cart, checkout, orders, profile, and admin catalog. Talks to the Rails GraphQL API via Apollo Client (`POST /api/graphql`).
+Frontend for the gift store (React + Vite). Includes auth, shop, cart, checkout, orders, profile, and admin catalog. Uses Apollo Client to call the Rails GraphQL API (`POST /api/graphql`).
 
 ## Setup
 
